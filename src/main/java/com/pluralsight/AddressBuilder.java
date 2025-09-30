@@ -5,16 +5,18 @@ import java.util.Scanner;
 public class AddressBuilder {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        new Scanner("Please provide the following information");
+        private String name; AddressBuilder;
 
-        Full name: Grover Smith
-        Billing Street: 123 Main Street
-        Billing City: Middleton
-        Billing State: TX
-        Billing Zip: 75111
-        Shipping Street: 456 Big Sky Blvd
-        Shipping City: Outer Rim
-        Shipping State: TX
-        Shipping Zip: 75333
+        String string = ") " ;
+        String middleton = "middleton"
+        class address
+         name :("Grover Smith)
+        Street: ("123 main ") "
+       Scanner billing State: ("TX)
+        Scanner billing Zip: ("75111")
+        Scanner shipping Street: ("456 Big Sky Blvd)
+       Scanner shipping City: ("Outer Rim")
+       Scanner shipping State: ("TX)
+        Scanner shipping Zip: ("75333)
     }
 }
